@@ -1,69 +1,95 @@
-# 👋 Hi, I'm Vaibhavi Banarase!
+# Hi there, I'm Vaibhavi Banarase! 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Java+Developer;Computer+Science+Engineering+Student;Full+Stack+Development+Enthusiast" />
-</p>
+### 💻 Computer Science Engineering Student | Java Developer
 
-<p align="center">
-  <b>Java Developer | Software Development | Problem Solving</b>
-</p>
+I enjoy building software applications, exploring new technologies and solving real-world problems through code.
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Java+Development;Full+Stack+Development;Exploring+AI+%26+Machine+Learning;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=21\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Java+Development;Full+Stack+Development;Exploring+AI+%26+Machine+Learning;Learning+Something+New+Every+Day)" />
+\</p>
 
 ---
 
-## 🙋‍♀️ About Me
+## 👩‍💻 About Me
 
-- 🎓 Computer Science Engineering Student (2027)
-- 💻 Interested in Java Development and Software Engineering.
+- 🎓 B.Tech in Computer Science & Engineering (2027)
+- 💡 Interested in Java Development and Backend Engineering.
 - 🌱 Currently learning Spring Boot and Data Structures & Algorithms.
-- 🚀 Building projects in Java, Full Stack and AI/ML.
-- 🤝 Always excited to learn and explore new technologies.
+- 🔭 Working on an AI-Powered ERP project.
+- 🚀 Interested in building practical software solutions.
+- 🤝 Open to collaboration and learning opportunities.
 
-## 🛠️ Languages and Tools
+## 🛠️ Technical Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,c,html,css,js,react,mysql,spring,git,github,vscode,idea&perline=6" />
-</p>
+**Programming Languages**
 
-## 🚀 Featured Projects
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,c,js](https://skillicons.dev/icons?i=java,c,js)" /> \</p>
 
-| Project | Description |
-|---|---|
-| 🤖 AI-Powered ERP | Inventory and procurement management with analytics |
-| 🌱 AgriYield Predictor | Machine learning-based crop yield prediction |
-| 🤟 ISL Translator | Indian Sign Language to text and speech |
-| 🏦 Java ATM Simulator | Banking application using Java Swing and MySQL |
-| 🎵 TuneFlow | Full-stack music player application |
+**Web Technologies & Frameworks**
 
-## 📊 GitHub Statistics
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs](https://skillicons.dev/icons?i=html,css,react,nodejs)" /> \</p>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VaibhaviBanarase&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaibhaviBanarase&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+**Database & Development Tools**
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=VaibhaviBanarase&theme=tokyonight&hide_border=true" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,idea](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,idea)" />
+\</p>
 
-## 📈 Contribution Activity
+**Currently Learning**
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VaibhaviBanarase&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/VaibhaviBanarase">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/vaibhavibanarase/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=spring](https://skillicons.dev/icons?i=spring)" /> \</p>
 
 ---
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! Happy Coding!
-</p>
+## 🚀 Projects
+
+### 🤖 AI-Powered ERP System
+
+An inventory and procurement management system with business analytics. Working as a Backend Developer in the team.
+
+### 🌱 AI-Powered AgriYield Predictor
+
+A machine learning project that predicts crop yield using environmental and soil data. Developed during the Infosys Springboard virtual internship.
+
+[View Project](https://github.com/VaibhaviBanarase/AgriYield-Predictor-Forecasting-Crop-Yield-Using-Environmental-and-Soil-Data)
+
+### 🤟 Indian Sign Language Translator
+
+A project that translates Indian Sign Language gestures into text and speech using computer vision and machine learning.
+
+### 🏦 Java ATM Simulator
+
+A desktop banking application developed using Java Swing and MySQL.
+
+### 🎵 TuneFlow – Full Stack Music Player
+
+A full-stack music streaming application built with React, Redux, Node.js, Express, MongoDB and JWT authentication.
+
+[View Project](https://github.com/VaibhaviBanarase/TuneFlow-FullStack-Music-Player)
+
+---
+
+## 🎓 Internship & Certifications
+
+- **Infosys Springboard** – AI-Powered AgriYield Predictor Virtual Internship.
+- **NPTEL** – Programming in Java (Elite + Silver, 81%).
+- **EduSkills / AICTE** – Python Full Stack, AI/ML, Cloud and Java Full Stack certifications.
+- **Deloitte Australia** – Cyber Job Simulation.
+
+---
+
+## 📚 Current Learning Goals
+
+- Strengthening Java programming and OOP concepts.
+- Practising Data Structures and Algorithms.
+- Learning Spring Boot and REST API development.
+- Improving backend development and database skills.
+- Building projects and improving problem-solving abilities.
+
+---
+
+## 🤝 Let's Connect!
+
+\<p align="center">   \<a href="[https://github.com/VaibhaviBanarase](https://github.com/VaibhaviBanarase)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/vaibhavibanarase/](https://www.linkedin.com/in/vaibhavibanarase/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   \<i>Learning, building and growing one project at a time. ✨\</i> \</p>
