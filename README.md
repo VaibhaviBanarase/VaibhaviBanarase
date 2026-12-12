@@ -14,7 +14,6 @@
 
 - 🎓 Computer Science Engineering Student (2027)
 - 💻 Interested in Java Development and Software Engineering.
-- 🌱 Currently learning Spring Boot and Data Structures & Algorithms.
 - 🚀 Building projects in Java, Full Stack and AI/ML.
 - 🤝 Always excited to learn and explore new technologies.
 
